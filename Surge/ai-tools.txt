@@ -31,6 +31,8 @@ DOMAIN,mixboard.google.com
 DOMAIN,opal.google
 DOMAIN,opal.google.com
 DOMAIN,appcatalyst.pa.googleapis.com
+# chrome
+DOMAIN,clientservices.googleapis.com
 
 # >> Google Gemini
 DOMAIN,bard.google.com
