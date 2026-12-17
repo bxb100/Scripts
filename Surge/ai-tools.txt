@@ -44,6 +44,7 @@ DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,gemini.admin.google.com
 
 # >> Google DeepMind
 DOMAIN-SUFFIX,deepmind.com
@@ -144,6 +145,7 @@ DOMAIN,api.jetbrains.ai
 
 # >> Grok
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.bot
 
 # >> OpenRouter AI - Unified Relay
 DOMAIN,openrouter.ai
