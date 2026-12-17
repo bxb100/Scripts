@@ -145,6 +145,7 @@ DOMAIN,api.jetbrains.ai
 
 # >> Grok
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.bot
 
 # >> OpenRouter AI - Unified Relay
 DOMAIN,openrouter.ai
