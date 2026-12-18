@@ -31,7 +31,7 @@ DOMAIN,appcatalyst.pa.googleapis.com
 # chrome
 DOMAIN,clientservices.googleapis.com
 # Google Experminet AI product
-DOMAIN-SUFFIX, google
+DOMAIN-SUFFIX,google
 
 # >> Google Gemini
 PROCESS-NAME,Gemini
