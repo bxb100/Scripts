@@ -1,4 +1,12 @@
-## Tailscale.js
+## tailscale-dns.js
+
+Settings -> Trust credentials -> 创建 OAuth with `Devices:Core:Read` 权限
+
+# tailscale-override.yaml
+
+Mihomo/Clash 需要配置的 proxy 和 rules, 记得也要配置 `tailscale-dns.js` 覆写
+
+## ~~Tailscale.js~~ 
 
 <https://tailscale.com/api#tag/devices/GET/tailnet/{tailnet}/devices>
 
