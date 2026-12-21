@@ -20,28 +20,27 @@ DOMAIN-KEYWORD,openai
 DOMAIN-SUFFIX,chatgpt.site
 
 # >> Google 产品
-PROCESS-NAME,Gemini
 DOMAIN,jules.google.com
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN,aida.googleapis.com
 DOMAIN-SUFFIX,appspot.com
-DOMAIN,labs.google
 DOMAIN,labs.google.com
 DOMAIN,mixboard.google.com
-DOMAIN,opal.google
 DOMAIN,opal.google.com
 DOMAIN,appcatalyst.pa.googleapis.com
 # chrome
 DOMAIN,clientservices.googleapis.com
+# Google Experminet AI product
+DOMAIN-SUFFIX,google
 
 # >> Google Gemini
+PROCESS-NAME,Gemini
 DOMAIN,bard.google.com
 DOMAIN,gemini.google.com
 DOMAIN,play.google.com
 DOMAIN,mtalk.google.com
 DOMAIN,www.google.com
 DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,gemini.admin.google.com
@@ -68,10 +67,8 @@ DOMAIN-SUFFIX,g.ai
 DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
 
 # >> Google NotebookLM
-DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN,notebooklm-pa.googleapis.com
-DOMAIN-SUFFIX,notebook.google
 
 # >> Google antigravity
 DOMAIN,antigravity-unleash.goog
@@ -123,6 +120,7 @@ DOMAIN-SUFFIX,openart.ai
 # api.*.githubcopilot.com is not required, since the ip & asn information are coming from api.github.com
 # see https://github.com/SukkaW/Surge/pull/46#discussion_r1849641627
 DOMAIN,api.github.com
+DOMAIN,noodles.github.com
 
 # >> Microsoft Copilot
 DOMAIN,copilot.microsoft.com
