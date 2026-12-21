@@ -43,6 +43,7 @@ DOMAIN,www.google.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN,gemini.admin.google.com
 
 # >> Google DeepMind
 DOMAIN-SUFFIX,deepmind.com
@@ -119,6 +120,7 @@ DOMAIN-SUFFIX,openart.ai
 # api.*.githubcopilot.com is not required, since the ip & asn information are coming from api.github.com
 # see https://github.com/SukkaW/Surge/pull/46#discussion_r1849641627
 DOMAIN,api.github.com
+DOMAIN,noodles.github.com
 
 # >> Microsoft Copilot
 DOMAIN,copilot.microsoft.com
@@ -141,6 +143,7 @@ DOMAIN,api.jetbrains.ai
 
 # >> Grok
 DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grok.bot
 
 # >> OpenRouter AI - Unified Relay
 DOMAIN,openrouter.ai
